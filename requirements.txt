@@ -1,0 +1,9 @@
+aiogram
+SQLAlchemy
+aiosqlite
+python-dotenv
+requests
+telethon
+pysocks
+httpx[socks]
+greenlet
